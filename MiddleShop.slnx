@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MiddleShop/MiddleShop.vcxproj" Id="cd240922-480f-4684-9162-a1d5d05bf261" />
+</Solution>
